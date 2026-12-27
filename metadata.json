@@ -1,0 +1,6 @@
+{
+  "name": "Teni Varro",
+  "description": "Interior design portfolio for Teni Varro, designing small homes and studios. Rooms that earn their space.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
